@@ -1,0 +1,6 @@
+@revision_HostAddress = http://localhost:5296
+
+GET {{revision_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
